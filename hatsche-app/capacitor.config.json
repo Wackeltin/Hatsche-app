@@ -1,0 +1,9 @@
+{
+  "appId": "de.privat.hatsche",
+  "appName": "Hatsche",
+  "webDir": "www",
+  "backgroundColor": "#14102a",
+  "ios": {
+    "contentInset": "never"
+  }
+}
